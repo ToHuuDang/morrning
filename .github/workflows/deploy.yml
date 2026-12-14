@@ -59,7 +59,7 @@ jobs:
         env:
           GITHUB_PAGES_REPO: ${{ github.event.repository.name }}
         run: |
-          npm install
+          npm install --legacy-peer-deps
           npm run build
 
       - name: Upload GitHub Pages artifact
